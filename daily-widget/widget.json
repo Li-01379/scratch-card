@@ -1,1 +1,26 @@
-{"skill": "f20da9d1.f05c9878", "harness": "1.1", "name": "今天該做什麼", "prompt": "幫我做一個iPhone手機桌面小工具 我想要做一個每天提醒我該做什麼事的小工具", "look": {"level": 3, "style": "Sun path", "idea": "What I should do now, and what is left", "hero": "The task of the hour under the sun's path", "archetype": "arc", "palette": "light purple, deep violet", "type": "rounded"}, "hosts": [], "location": false, "settings": [], "connector": null, "updates": [{"kind": "clock", "origin": "inferred", "every": 210}]}
+{
+ "skill": "f20da9d1.ddaf67c0",
+ "harness": "1.1",
+ "name": "今天該做什麼",
+ "prompt": "每天提醒我該做什麼事的桌面小工具，微透明白色底，不要紫色，可以在小工具上直接編輯項目",
+ "look": {
+  "level": 3,
+  "style": "Sun path",
+  "idea": "What I should do now, and what is left",
+  "hero": "The task of the hour under the sun's path",
+  "archetype": "arc",
+  "palette": "frosted white, ink, blue",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 210
+  }
+ ]
+}
